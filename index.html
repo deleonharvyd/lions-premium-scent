@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Lions Premium Scent | Authentic branded perfume, Philippines</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Authentic branded perfumes from Rasasi, Armaf, Afnan, Khadlaj and Lattafa. Delivered to your door anywhere in the Philippines.">
+<meta name="theme-color" content="#0f0b07">
+<meta property="og:title" content="The Lions Premium Scent">
+<meta property="og:description" content="Authentic branded perfumes, delivered to your door anywhere in the Philippines.">
+<meta property="og:type" content="website">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,500&family=Hanken+Grotesk:wght@400;500;600;700&family=Red+Hat+Display:wght@700;800;900&family=Square+Peg&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#shop">Skip to the perfumes</a>
+<p id="notice" class="notice" hidden></p>
+
+<header class="top"><div class="in">
+  <a class="mark" href="#home" aria-label="The Lions Premium Scent, home"><img src="img/lion.svg" alt="" width="46" height="46"><span>The Lions<small>Premium Scent</small></span></a>
+  <nav aria-label="Main"><a href="#finder">Scent finder</a><a href="#shop">Perfumes</a><a href="#delivery">Delivery</a><a href="#questions">FAQ</a></nav>
+  <button id="cartOpen" class="bag" type="button"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 8h14l1 13H4L5 8Zm3.500 0V6.500a3.500 3.500 0 0 1 7 0V8" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linejoin="round"/></svg><span>Bag</span> <b id="cartCount">0</b></button>
+</div></header>
+
+<main id="home">
+<section class="hero dark" id="hero">
+  <canvas id="sillage" aria-hidden="true"></canvas>
+  <div class="in hero-in">
+    <div class="hero-copy">
+      <h1><span>Walk in once.</span> <span>Be remembered</span> <em>twice.</em></h1>
+      <p class="hand">before hello, and after goodbye
+        <svg viewBox="0 0 300 16" aria-hidden="true"><path pathLength="1" d="M3 9C38 0 58 1 72 8s34 7 58-1 40-6 56 1 40 6 60-1 34-4 50-1"/></svg></p>
+      <p class="lead">Authentic branded perfumes, delivered to your door anywhere in the Philippines.</p>
+      <div class="acts"><a class="btn" href="#shop">Shop the collection<i></i></a><a class="link" href="#finder">Help me choose</a></div>
+    </div>
+    <div class="hero-show">
+      <svg class="orbit" viewBox="0 0 600 600" aria-hidden="true"><circle cx="300" cy="300" r="292"/><circle cx="300" cy="300" r="236" stroke-dasharray="2 9"/></svg>
+      <button type="button" id="heroPic" aria-label="View this perfume"></button>
+      <p class="chip c1" id="chip1"></p><p class="chip c2" id="chip2"></p>
+    </div>
+    <div class="hero-tabs" id="heroTabs" role="group" aria-label="Featured perfumes"></div>
+  </div>
+</section>
+
+<div class="band" aria-hidden="true"><div id="band"></div></div>
+
+<section class="worry cream" id="why"><div class="in">
+  <div class="head"><h2>Buying perfume online shouldn’t feel like a <em>gamble.</em></h2>
+  <p>You can’t smell it through a screen. You can’t hold the box. And you have heard the stories. So here is a straight answer to every worry.</p></div>
+  <div class="qa">
+    <article><h3>“What if it’s fake?”</h3><p><b>It’s authentic, in its original box.</b> No clones, no refills. Our photos show the actual bottle beside its own box, so you know what to look for when yours arrives.</p></article>
+    <article><h3>“What if I don’t like it?”</h3><p><b>You’ll know the scent before you pay.</b> Every perfume lists how it opens, what sits at its heart, and what stays on your skin.</p></article>
+    <article id="worryPay"><h3>“What if I pay and nothing comes?”</h3><p id="payWorry"></p></article>
+  </div>
+</div></section>
+
+<section class="who dark"><div class="in">
+  <div class="head"><h2>One of these is <em>you.</em></h2><p>A good scent has a job to do. Start with yours.</p></div>
+  <div class="who-grid" id="who"></div>
+</div></section>
+
+<section class="finder cream" id="finder"><div class="in">
+  <div class="head"><h2>Don’t know which scent to <em>choose?</em></h2>
+  <p>Pick a note you already love, like vanilla or fresh citrus. We’ll show you the perfumes that have it.</p></div>
+  <div class="finder-box">
+    <div class="pickside">
+      <h3>1. What kind of scent do you like?</h3>
+      <div id="fams" class="pills" role="group" aria-label="Scent families"></div>
+      <h3>2. Pick a note</h3>
+      <div id="noteWords" class="pills small" role="group" aria-label="Fragrance notes"></div>
+    </div>
+    <div class="hitside"><p id="hitLine" class="hitline" aria-live="polite"></p><div id="noteHits" class="hits"></div></div>
+  </div>
+</div></section>
+
+<section class="shop" id="shop"><div class="in">
+  <div class="head"><h2>Find the one they’ll <em>ask about.</em></h2><p id="shopCount" aria-live="polite"></p></div>
+  <div class="tools">
+    <div class="pills small" id="chips" role="group" aria-label="Filter perfumes"></div>
+    <label class="find"><span class="sr">Search perfumes</span><input id="search" type="search" placeholder="Name or note" autocomplete="off"></label>
+    <label class="sort"><span class="sr">Sort</span><select id="sort"><option value="">Sort: our picks</option><option value="name">Name, A to Z</option><option value="low">Price, low to high</option><option value="high">Price, high to low</option></select></label>
+  </div>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<section class="deliver dark" id="delivery"><div class="in">
+  <div class="head"><h2>From our shelf to your <em>door.</em></h2><p>Three steps. No account needed.</p></div>
+  <div class="deliver-in">
+    <ol class="steps">
+      <li><h3>Fill your bag</h3><p>Choose your perfumes and give us your address.</p></li>
+      <li><h3>Pay your way</h3><p id="payStep"></p></li>
+      <li><h3>We confirm and ship</h3><p>We check every order ourselves, then email you when it is on the way.</p></li>
+    </ol>
+    <div class="ticket"><h3>Delivery fee per order</h3><div id="rates"></div><p class="fine">Your fee is set by your province. You will see it before you order.</p><p id="freeShip" hidden></p></div>
+  </div>
+</div></section>
+
+<section class="faq cream" id="questions"><div class="in">
+  <div class="head"><h2>Good questions, <em>answered.</em></h2><p>Still unsure? <a href="#contact">Message us</a> with a scent you already like and we will suggest one.</p></div>
+  <div class="faq-list">
+    <details open><summary>Are your perfumes authentic?</summary><p>Yes. Every perfume we sell is authentic and comes in its original box.</p></details>
+    <details><summary>How do I pay online?</summary><p>Choose your payment option at checkout and place your order. Scan the QR code with your app, then enter the reference number from your receipt. We match it against our account before we mark your order as paid.</p></details>
+    <details><summary>Can I pay cash on delivery?</summary><p id="codAnswer"></p></details>
+    <details><summary>How much is delivery?</summary><p>It depends on your province. Choose your address at checkout and the fee is added for you.</p></details>
+    <details><summary>How do I choose without smelling it?</summary><p>Use the <a href="#finder">scent finder</a>. Pick a note you already enjoy and it shows every perfume here that has it.</p></details>
+  </div>
+</div></section>
+</main>
+
+<footer class="dark" id="contact"><div class="in">
+  <div class="last"><img src="img/lion.svg" alt="" width="104" height="104"><h2>Your next compliment is one bottle <em>away.</em></h2><a class="btn" href="#shop">Find my scent<i></i></a></div>
+  <div class="foot">
+    <p class="mark"><img src="img/lion.svg" alt="" width="46" height="46"><span>The Lions<small>Premium Scent</small></span></p>
+    <p class="reach"><a id="cFb" rel="noopener" target="_blank">Facebook page</a><a id="cTel"></a><a id="cMail"></a><span id="cSample" class="fine" hidden>Sample contact details</span></p>
+  </div>
+  <p class="fine legal">The Lions Premium Scent is an independent seller. Brand names belong to their owners.</p>
+</div></footer>
+
+<dialog id="product" class="product" aria-label="Perfume details"></dialog>
+<dialog id="cart" class="cart" aria-label="Your bag"></dialog>
+<dialog id="checkout" class="checkout" aria-label="Checkout"></dialog>
+<div id="toast" class="toast" role="status"></div>
+<noscript><p class="notice">Please turn on JavaScript to browse and order.</p></noscript>
+<script src="config.js"></script>
+<script src="catalog.js"></script>
+<script src="ph/index.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
